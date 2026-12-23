@@ -444,3 +444,449 @@ a {
     color: #999;
     font-size: 13px;
 }
+/* =========================
+   GLOBAL
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #fff;
+    color: #222;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+}
+
+a {
+    color: inherit;
+}
+
+/* =========================
+   HEADER
+========================= */
+
+#site-header {
+    border-bottom: 1px solid #eaeaea;
+}
+
+#header-container {
+    max-width: 850px;
+    margin: auto;
+    padding: 22px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#site-logo {
+    font-size: 19px;
+    font-weight: 700;
+    text-decoration: none;
+    letter-spacing: -0.5px;
+}
+
+#main-navigation {
+    display: flex;
+    gap: 25px;
+}
+
+#main-navigation a {
+    text-decoration: none;
+    font-size: 13px;
+    color: #777;
+}
+
+#main-navigation a:hover,
+#main-navigation a.active {
+    color: #111;
+}
+
+/* =========================
+   MAIN
+========================= */
+
+#main-content {
+    max-width: 850px;
+    margin: auto;
+    padding: 90px 20px;
+}
+
+/* =========================
+   INTRODUCTION
+========================= */
+
+#introduction {
+    max-width: 650px;
+    margin-bottom: 100px;
+}
+
+#intro-label {
+    font-size: 11px;
+    letter-spacing: 2px;
+    color: #888;
+    margin-bottom: 22px;
+}
+
+#intro-title {
+    font-size: 43px;
+    line-height: 1.25;
+    letter-spacing: -1.5px;
+    font-weight: 600;
+    margin-bottom: 22px;
+}
+
+#intro-description {
+    max-width: 550px;
+    color: #777;
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+/* =========================
+   ARTICLES
+========================= */
+
+#articles-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+#articles-heading h2 {
+    font-size: 19px;
+    font-weight: 600;
+}
+
+#view-all-link {
+    font-size: 13px;
+    text-decoration: none;
+    color: #777;
+}
+
+#view-all-link:hover {
+    color: #111;
+}
+
+#empty-articles {
+    border-top: 1px solid #eee;
+    padding: 22px 0;
+    font-size: 14px;
+    color: #888;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+#site-footer {
+    border-top: 1px solid #eee;
+    padding: 25px 20px;
+    text-align: center;
+}
+
+#footer-text {
+    font-size: 12px;
+    color: #999;
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 600px) {
+
+    #header-container {
+        padding: 18px 20px;
+    }
+
+    #main-navigation {
+        gap: 17px;
+    }
+
+    #main-navigation a {
+        font-size: 12px;
+    }
+
+    #main-content {
+        padding: 65px 20px;
+    }
+
+    #introduction {
+        margin-bottom: 75px;
+    }
+
+    #intro-title {
+        font-size: 34px;
+        letter-spacing: -1px;
+    }
+
+}
+
+
+/* =========================
+   ARTICLES PAGE
+========================= */
+
+#articles-introduction {
+    max-width: 650px;
+    margin-bottom: 75px;
+}
+
+#articles-label {
+    font-size: 11px;
+    letter-spacing: 2px;
+    color: #888;
+    margin-bottom: 20px;
+}
+
+#articles-title {
+    font-size: 40px;
+    line-height: 1.3;
+    letter-spacing: -1px;
+    margin-bottom: 18px;
+}
+
+#articles-description {
+    font-size: 15px;
+    color: #777;
+    line-height: 1.9;
+}
+
+#archive-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 15px;
+    margin-bottom: 5px;
+}
+
+#archive-heading h2 {
+    font-size: 19px;
+    font-weight: 600;
+}
+
+#article-count {
+    font-size: 12px;
+    color: #999;
+}
+
+#articles-archive #empty-articles {
+    border-top: none;
+}
+
+@media (max-width: 600px) {
+
+    #articles-title {
+        font-size: 33px;
+    }
+
+    #articles-introduction {
+        margin-bottom: 60px;
+    }
+
+}
+
+
+/* =========================
+   ABOUT PAGE
+========================= */
+
+#about-section {
+    max-width: 650px;
+}
+
+#about-label {
+    font-size: 11px;
+    letter-spacing: 2px;
+    color: #888;
+    margin-bottom: 20px;
+}
+
+#about-title {
+    font-size: 40px;
+    line-height: 1.3;
+    letter-spacing: -1px;
+    margin-bottom: 35px;
+}
+
+#about-content {
+    color: #666;
+    font-size: 15px;
+    line-height: 2;
+}
+
+#about-content p {
+    margin-bottom: 22px;
+}
+
+@media (max-width: 600px) {
+
+    #about-title {
+        font-size: 33px;
+    }
+
+    #about-content {
+        font-size: 14px;
+        line-height: 1.9;
+    }
+
+}
+
+
+/* =========================
+   INDIVIDUAL ARTICLE PAGE
+========================= */
+
+#article-content {
+    max-width: 680px;
+    margin: auto;
+}
+
+#back-to-articles {
+    display: inline-block;
+    font-size: 13px;
+    color: #777;
+    text-decoration: none;
+    margin-bottom: 55px;
+}
+
+#back-to-articles:hover,
+#article-back-link:hover {
+    color: #111;
+}
+
+#article-header {
+    margin-bottom: 45px;
+}
+
+#article-category {
+    font-size: 11px;
+    letter-spacing: 1.8px;
+    color: #888;
+    margin-bottom: 18px;
+}
+
+#article-title {
+    font-size: 42px;
+    line-height: 1.25;
+    letter-spacing: -1.3px;
+    font-weight: 600;
+    margin-bottom: 18px;
+}
+
+#article-subtitle {
+    font-size: 16px;
+    line-height: 1.8;
+    color: #777;
+    margin-bottom: 22px;
+}
+
+#article-meta {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #999;
+    font-size: 12px;
+}
+
+#article-body {
+    font-size: 16px;
+    line-height: 2;
+    color: #444;
+}
+
+#article-body p {
+    margin-bottom: 25px;
+}
+
+#article-body h2 {
+    font-size: 23px;
+    color: #222;
+    margin: 40px 0 18px;
+    line-height: 1.4;
+}
+
+#article-footer {
+    border-top: 1px solid #eee;
+    margin-top: 55px;
+    padding-top: 25px;
+}
+
+#article-back-link {
+    font-size: 13px;
+    color: #777;
+    text-decoration: none;
+}
+
+@media (max-width: 600px) {
+
+    #article-title {
+        font-size: 33px;
+        letter-spacing: -0.8px;
+    }
+
+    #article-subtitle {
+        font-size: 14px;
+    }
+
+    #article-body {
+        font-size: 15px;
+    }
+
+    #article-body h2 {
+        font-size: 21px;
+    }
+
+    #back-to-articles {
+        margin-bottom: 40px;
+    }
+
+}
+
+/* Dynamic article listing */
+
+.article-card {
+    padding: 24px 0;
+    border-bottom: 1px solid #e8e8e8;
+}
+
+.article-card-category {
+    font-size: 11px;
+    letter-spacing: 1px;
+    color: #888;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+}
+
+.article-card h3 {
+    font-size: 21px;
+    font-weight: 500;
+    margin-bottom: 10px;
+}
+
+.article-card h3 a {
+    color: #171717;
+    text-decoration: none;
+}
+
+.article-card h3 a:hover {
+    color: #666;
+}
+
+.article-card-excerpt {
+    color: #666;
+    line-height: 1.7;
+    margin-bottom: 12px;
+}
+
+.article-card-date {
+    color: #999;
+    font-size: 13px;
+}
