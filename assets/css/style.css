@@ -403,3 +403,44 @@ a {
     }
 
 }
+
+/* Dynamic article listing */
+
+.article-card {
+    padding: 24px 0;
+    border-bottom: 1px solid #e8e8e8;
+}
+
+.article-card-category {
+    font-size: 11px;
+    letter-spacing: 1px;
+    color: #888;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+}
+
+.article-card h3 {
+    font-size: 21px;
+    font-weight: 500;
+    margin-bottom: 10px;
+}
+
+.article-card h3 a {
+    color: #171717;
+    text-decoration: none;
+}
+
+.article-card h3 a:hover {
+    color: #666;
+}
+
+.article-card-excerpt {
+    color: #666;
+    line-height: 1.7;
+    margin-bottom: 12px;
+}
+
+.article-card-date {
+    color: #999;
+    font-size: 13px;
+}
